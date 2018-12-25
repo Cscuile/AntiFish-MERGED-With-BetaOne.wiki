@@ -1,4 +1,5 @@
-[NOTE: If you want me to add anything please feel free to message me on discord about it. Cscuile#0044
+[NOTE: If you want me to add anything please feel free to message me on discord about it. Cscuile#0044]
+
 **What is AntiFish?**
 AntiFish is a Neural Network designed to exploit weaknesses within Stockfish. The hope is that one day AntiFish can be used to improve Stockfish itself.
 
