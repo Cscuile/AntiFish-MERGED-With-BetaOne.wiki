@@ -1,4 +1,4 @@
-**GENERAL INFORMATION**# 
+# **GENERAL INFORMATION**
 
 
 The main "Hub" for AntiFish can be found on the Stockfish Discord. 
